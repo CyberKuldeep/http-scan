@@ -47,7 +47,7 @@ python3 http-scan.py -h
 ```bash
 usage: http-scan.py [-h] [-d DOMAIN] [-t TARGET] [-p PORT [PORT ...]] [-o OUTPUT] [-v]
 
-HTTP Vulnerability Scanner - by kuldeep (latest version)
+HTTP Vulnerability Scanner - (latest version)
 
 options:
   -h, --help            Show this help message and exit
