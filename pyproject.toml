@@ -1,0 +1,9 @@
+[project]
+name = "http-scan"
+version = "1.1.0"
+description = "Defensive HTTP exposure checker: security headers, TLS, methods and banner checks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kuldeep Pal" }]
+dependencies = []
